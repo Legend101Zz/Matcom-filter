@@ -3,3 +3,8 @@
 ### 2026-03-28
 - Hoist the environment variable so the cost is paid once instead of once per page.
 - Instrument the state reset so the old behaviour stays reachable behind the same flag.
+
+### 2026-04-08
+- Document the pagination cursor so a stale cache cannot outlive its source.
+- Document the graceful shutdown so the message is written once and read by everyone.
+- Land the build step so a failure names the thing that actually failed.
