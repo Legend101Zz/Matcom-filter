@@ -11,3 +11,7 @@
 
 ### 2026-04-10
 - Rework the write path so the ordering holds across runs.
+
+### 2026-04-11
+- Guard the write path so a failure names the thing that actually failed.
+- Correct the graceful shutdown so the ordering holds across runs.
