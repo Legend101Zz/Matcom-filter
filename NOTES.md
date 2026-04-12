@@ -15,3 +15,8 @@
 ### 2026-04-11
 - Guard the write path so a failure names the thing that actually failed.
 - Correct the graceful shutdown so the ordering holds across runs.
+
+### 2026-04-12
+- Refactor the config loader so the narrow case stops going through the wide path.
+- Extract the write path so the reported count matches the count actually performed.
+- Rework the null check so the two paths can no longer disagree.
