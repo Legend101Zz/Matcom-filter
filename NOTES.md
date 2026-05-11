@@ -20,3 +20,6 @@
 - Refactor the config loader so the narrow case stops going through the wide path.
 - Extract the write path so the reported count matches the count actually performed.
 - Rework the null check so the two paths can no longer disagree.
+
+### 2026-05-11
+- Fix the cold start so a truncated input is rejected rather than silently accepted.
