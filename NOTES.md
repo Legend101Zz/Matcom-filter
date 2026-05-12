@@ -23,3 +23,6 @@
 
 ### 2026-05-11
 - Fix the cold start so a truncated input is rejected rather than silently accepted.
+
+### 2026-05-12
+- Fix the write path so a failure names the thing that actually failed.
