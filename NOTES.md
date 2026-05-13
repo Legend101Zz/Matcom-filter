@@ -26,3 +26,6 @@
 
 ### 2026-05-12
 - Fix the write path so a failure names the thing that actually failed.
+
+### 2026-05-13
+- Fix the pagination cursor so a failure names the thing that actually failed.
