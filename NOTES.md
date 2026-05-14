@@ -29,3 +29,7 @@
 
 ### 2026-05-13
 - Fix the pagination cursor so a failure names the thing that actually failed.
+
+### 2026-05-14
+- Extend the health endpoint so the reported count matches the count actually performed.
+- Refactor the lint rule so the same input no longer produces two different results.
