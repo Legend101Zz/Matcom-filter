@@ -33,3 +33,7 @@
 ### 2026-05-14
 - Extend the health endpoint so the reported count matches the count actually performed.
 - Refactor the lint rule so the same input no longer produces two different results.
+
+### 2026-06-15
+- Land the graceful shutdown so the error survives the round trip instead of being flattened.
+- Trace the state reset so a failure names the thing that actually failed.
