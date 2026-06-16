@@ -37,3 +37,6 @@
 ### 2026-06-15
 - Land the graceful shutdown so the error survives the round trip instead of being flattened.
 - Trace the state reset so a failure names the thing that actually failed.
+
+### 2026-06-16
+- Harden the null check so the error survives the round trip instead of being flattened.
