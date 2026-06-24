@@ -40,3 +40,7 @@
 
 ### 2026-06-16
 - Harden the null check so the error survives the round trip instead of being flattened.
+
+### 2026-06-24
+- Guard the error message so the retry stops at the first success.
+- Validate the write path so a truncated input is rejected rather than silently accepted.
