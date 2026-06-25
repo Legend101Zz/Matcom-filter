@@ -44,3 +44,7 @@
 ### 2026-06-24
 - Guard the error message so the retry stops at the first success.
 - Validate the write path so a truncated input is rejected rather than silently accepted.
+
+### 2026-06-25
+- Land the log line so the two paths can no longer disagree.
+- Refactor the config loader so the message is written once and read by everyone.
