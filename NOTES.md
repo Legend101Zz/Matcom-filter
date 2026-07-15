@@ -48,3 +48,7 @@
 ### 2026-06-25
 - Land the log line so the two paths can no longer disagree.
 - Refactor the config loader so the message is written once and read by everyone.
+
+### 2026-07-15
+- Simplify the retry ladder so the same input no longer produces two different results.
+- Pin the input validation so the two paths can no longer disagree.
